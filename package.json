@@ -14,12 +14,12 @@
     "templates/*"
   ],
   "scripts": {
-    "build": "turbo run build",
-    "build:cli": "turbo --filter=shadcn-ui build",
-    "build:registry": "pnpm --filter=www build:registry",
-    "dev": "turbo run dev --parallel",
-    "dev:cli": "turbo --filter=shadcn-ui dev",
-    "start:cli": "pnpm --filter=shadcn-ui start:dev",
+    "build": "node init && turbo run build",
+    "build:cli": "node init && turbo --filter=shadcn-ui build",
+    "build:registry": "node init && pnpm --filter=www build:registry",
+    "dev": "node init && turbo run dev --parallel",
+    "dev:cli": "node init && turbo --filter=shadcn-ui dev",
+    "start:cli": "node init && pnpm --filter=shadcn-ui start:dev",
     "lint": "turbo run lint",
     "lint:fix": "turbo run lint:fix",
     "preview": "turbo run preview",
